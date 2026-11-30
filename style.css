@@ -34,21 +34,18 @@ body {
 	list-style-type: none;
 	margin: 0;
 	padding: 0;
-	overflow: hidden;
 	background-color: rgba(51, 51, 51, 0.75);
+	display: flex;
+	justify-content: center;
 	position: fixed;
 	top: 0;
 	width: 100%;
-}
-
-#navbar ul li {
-	float: left;
+	-webkit-backface-visibility: hidden;
 }
 
 #navbar ul li a{
 	display: block;
 	color: white;
-	text-align: center;
 	padding: 14px 16px;
 	text-decoration: none;
 }
@@ -82,7 +79,13 @@ section {
 section h2 {
 	font-family: "Comic Sans Bold", serif;
 	margin-top: 0;
-	color: lime;
+	color: blue;
+}
+
+section h3 {
+	font-family: "Comic Sans Bold", serif;
+	margin-top: 0;
+	color: blue;
 }
 
 #end {
