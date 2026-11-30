@@ -88,6 +88,10 @@ section h3 {
 	color: blue;
 }
 
+iframe {
+	padding: 5px;
+}
+
 #end {
 	padding: 24px;
 	text-align: center;
